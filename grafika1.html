@@ -1,5 +1,330 @@
-<!doctype html><html lang="cs"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grafika 1 | Liga mistrů a síla soupeřů</title><style>
-:root{font-family:Barlow,system-ui,sans-serif;background:#071539;color:#f2f6ff}*{box-sizing:border-box}body{margin:0 auto;padding:30px 24px;max-width:1360px;background:radial-gradient(ellipse at 80% 0%,#173d93 0%,#0b215b 34%,#071539 75%);font-family:Barlow,system-ui,sans-serif}h1{font-size:clamp(27px,3.4vw,43px);letter-spacing:.01em;line-height:1.1;margin:0 0 12px;font-weight:800;font-family:'Barlow Condensed','Arial Narrow',sans-serif;text-transform:uppercase}.intro{color:#c7d7ff;font-size:16px;line-height:1.55;max-width:950px;margin:0 0 24px;font-family:Barlow,system-ui,sans-serif}.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:20px}.toolbar button{border:1px solid #6389d4;background:#173b82;color:white;border-radius:999px;padding:11px 17px;font-size:15px;font-weight:750;cursor:pointer;font-family:Barlow,system-ui,sans-serif}.toolbar button:hover{background:#2957aa}.toolbar button[aria-pressed=true]{background:#e6f0ff;color:#082258;border-color:#e6f0ff}.toolbar label{margin-left:auto;font-size:15px;color:#e0eaff;display:flex;align-items:center;gap:7px;font-family:Barlow,system-ui,sans-serif}.toolbar input{width:18px;height:18px;accent-color:#73adff}.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}.panel{min-width:0;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;overflow:visible!important;position:relative;isolation:isolate}.panel::before{content:"";position:absolute;inset:-14px -12px -18px;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 88% 75% at 50% 43%,rgba(28,73,157,.38) 0%,rgba(17,48,113,.23) 54%,transparent 100%)}.panel h2{background:transparent!important;padding-left:12px;font-size:19px;letter-spacing:.01em;padding-top:20px;padding-bottom:16px;margin:0;font-family:'Barlow Condensed','Arial Narrow',sans-serif;text-transform:uppercase;font-weight:800}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:17px;table-layout:auto;background:transparent;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700}th{background:rgba(9,29,78,.16)!important;color:#b7cdfc;font-size:12px;text-align:left;white-space:normal;text-transform:uppercase;letter-spacing:.02em;border:0!important;padding:7px 6px;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700}th,td{border-bottom:1px solid #4966a150}th:first-child,td:first-child{padding-left:15px;width:54px}td:nth-child(3),td:nth-child(4),th:nth-child(3),th:nth-child(4){text-align:right;white-space:nowrap}td:nth-child(2){font-weight:700;min-width:165px}td:nth-child(4){background:transparent;color:inherit;text-shadow:none}.ppbs-value{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;min-width:48px;min-height:48px;padding:0;border-radius:50%;background:#fff;color:#071b4a;font-size:13px;font-weight:900;line-height:1;filter:drop-shadow(0 2px 6px #020b2b99);font-family:'Barlow Condensed','Arial Narrow',sans-serif}.deemphasized .ppbs-value{filter:grayscale(.3) drop-shadow(0 2px 5px #020b2b77)}.ppbs-help{border:1px solid #8ac9ff;border-radius:8px;background:#174b91;color:#effaff;padding:7px 9px;font-weight:850;font-size:13px;cursor:pointer;font-family:'Barlow Condensed','Arial Narrow',sans-serif}.ppbs-help:hover,.ppbs-help:focus{background:#2877bc;outline:2px solid #b9e7ff;outline-offset:2px}.club{display:flex;align-items:center;gap:9px;justify-content:flex-start}.club-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-transform:uppercase;letter-spacing:.03em;font-family:'Barlow Condensed','Arial Narrow',sans-serif}.club img{width:26px;height:26px;object-fit:contain;flex:none}.club .fallback{width:26px;height:26px;display:none;align-items:center;justify-content:center;border-radius:50%;background:#4e78c0;color:white;font-size:10px;flex:none;font-family:Barlow,system-ui,sans-serif}.club img.bad{display:none}.club img.bad+.fallback{display:flex}tr.deemphasized{background:#29436d!important;color:#d0daed;opacity:.82;filter:saturate(.75)}tr.deemphasized td:nth-child(4){color:#c0d1e9}tr.deemphasized:hover,tr.deemphasized:focus{opacity:1;filter:none}tr.zone-top{background:#1c4c9b}tr.zone-bottom{background:#183e83}tr.cut-top td,tr.cut-bottom td{border-bottom:6px solid #86b8ff}tr.gap td{text-align:center!important;color:#dceaff!important;font-size:29px!important;font-weight:900;letter-spacing:7px;line-height:1;background:transparent!important;border:0!important;padding:4px!important;text-shadow:0 0 10px #5c9eff88}tbody tr[data-team]{cursor:pointer;height:50px;--row-color:rgba(22,57,120,.22);background:transparent!important}tbody tr[data-team]:hover{background:#3266b5;--row-color:rgba(57,111,198,.92)}tbody tr[data-team]:focus{outline:3px solid #a4d3ff;outline-offset:-3px}.panel.compact-season tbody tr[data-team]{height:43px}.panel tbody tr.zone-top{--row-color:rgba(36,93,183,.84)}.panel tbody tr.zone-bottom{--row-color:rgba(28,73,149,.84)}.panel tbody tr.deemphasized{--row-color:rgba(48,69,109,.66)}.panel tbody tr[data-team] td{padding:0 6px!important;vertical-align:middle;background:var(--row-color)!important;border-bottom:0!important}.panel tbody tr[data-team] td:first-child{background:linear-gradient(90deg,transparent,var(--row-color) 90%)!important}.panel tbody tr[data-team] td:last-child{background:linear-gradient(90deg,var(--row-color) 10%,transparent 100%)!important}.panel tbody tr.cut-top td,.panel tbody tr.cut-bottom td{border-bottom:0!important;box-shadow:inset 0 -5px 0 rgba(132,181,255,.85)}.panel tbody tr[data-team].spotlight .ppbs-value{filter:drop-shadow(0 0 7px rgba(145,211,255,.85))!important}.legend{display:flex;flex-wrap:wrap;gap:15px;margin:18px 0;font-size:14px;color:#e0eaff;font-family:Barlow,system-ui,sans-serif}.swatch{display:inline-block;width:14px;height:14px;border:1px solid #9abcf5;border-radius:3px;margin-right:7px;vertical-align:-2px}.detail{min-height:62px;border:1px solid #476db7;border-radius:13px;background:#102e70;padding:16px 18px;font-size:16px;line-height:1.5;font-family:Barlow,system-ui,sans-serif}@media(max-width:900px){body{padding:18px 12px}.toolbar label{margin-left:0;width:100%}}
-</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@600;700;800&display=swap"></head><body><h1>Rozhoduje výkon, nebo síla losu?</h1><p class="intro">Vybrané části konečných tabulek ligové fáze Ligy mistrů. Porovnejte body klubů a průměrný bodový zisk jejich osmi soupeřů. Vyšší průměr naznačuje náročnější los.</p><div class="toolbar"><button type="button" data-mode="2024/25" aria-pressed="true">2024/25</button><button type="button" data-mode="2025/26" aria-pressed="false">2025/26</button><label><input type="checkbox" id="sort"> Seřadit podle síly soupeřů</label></div><div class="grid" id="grid"></div><div class="legend"><span><i class="swatch" style="background:#1c4c9b"></i>Přímý postup (4.–8. místo)</span><span><i class="swatch" style="background:#183e83"></i>Postup do play-off (20.–24. místo)</span></div><div class="detail" id="detail" aria-live="polite">Vyberte klub v tabulce pro zobrazení detailu.</div><script>
-(()=>{'use strict';const seasons=[{id:'2024/25',rows:[[4,'Inter Milán',19,9],[5,'Atlético Madrid',18,8.5],[6,'Bayer Leverkusen',16,13.25],[7,'LOSC Lille',16,12.75],[8,'Aston Villa',16,9],[9,'Atalanta',15,11],[10,'Borussia Dortmund',15,10.88],[11,'Real Madrid',15,13.5],[12,'Bayern Mnichov',15,11.5],[20,'Juventus',12,11.75],[21,'Celtic',12,8.88],[22,'Manchester City',11,10.38],[23,'Sporting CP',11,10.75],[24,'Club Brugge',11,12.25],[25,'Dinamo Záhřeb',11,11.5],[26,'Stuttgart',10,8.12],[27,'Šachtar Doněck',7,12.12],[28,'Bologna',6,14],[29,'Crvena zvezda',6,12.88]]},{id:'2025/26',rows:[[3,'Liverpool',18,10.5],[4,'Tottenham',17,7.5],[5,'Barcelona',16,10],[6,'Chelsea',16,11.5],[7,'Sporting CP',16,10.5],[8,'Manchester City',16,9.5],[9,'Real Madrid',15,10.88],[10,'Inter Milán',15,10.62],[11,'PSG',14,14.62],[12,'Newcastle',14,10.62],[19,'Club Brugge',10,13.75],[20,'Galatasaray',10,10.62],[21,'AS Monaco',10,12.38],[22,'Karabach',10,9.62],[23,'Bodø/Glimt',9,11.62],[24,'Benfica',9,11.75],[25,'Olympique Marseille',9,12.62],[26,'Pafos',9,9.5],[27,'Union Saint-Gilloise',9,12.88],[28,'PSV Eindhoven',8,13.25],[29,'Athletic Bilbao',8,13.12],[30,'Neapol',8,10.88]]}];const localLogos={"Inter Milán":"italy_inter","Atlético Madrid":"spain_atletico-madrid","Bayer Leverkusen":"germany_bayer-leverkusen","LOSC Lille":"france_lille","Aston Villa":"england_aston-villa","Atalanta":"italy_atalanta","Borussia Dortmund":"germany_borussia-dortmund","Real Madrid":"spain_real-madrid","Bayern Mnichov":"germany_bayern-munchen","Juventus":"italy_juventus","Celtic":"scotland_celtic","Manchester City":"england_manchester-city","Sporting CP":"portugal_sporting-cp","Club Brugge":"belgium_club-brugge","Dinamo Záhřeb":"croatia_dinamo-zagreb","Stuttgart":"germany_vfb-stuttgart","Šachtar Doněck":"ukraine_shakhtar","Bologna":"italy_bologna","Crvena zvezda":"serbia_crvena-zvezda","Tottenham":"england_tottenham","Barcelona":"spain_barcelona","Chelsea":"england_chelsea","PSG":"france_paris-saint-germain","Newcastle":"england_newcastle","Galatasaray":"turkey_galatasaray","AS Monaco":"france_as-monaco","Karabach":"azerbaijan_qarabag","Bodø/Glimt":"norway_bodo-glimt","Benfica":"portugal_benfica","Olympique Marseille":"france_marseille","Pafos":"cyprus_pafos","Union Saint-Gilloise":"belgium_union-saint-Gilloise","PSV Eindhoven":"netherlands_psv","Athletic Bilbao":"spain_athletic-club","Liverpool":"england_liverpool","Neapol":"italy_napoli"};const logos={"Inter Milán":["Italy - Serie A","Inter Milan.png"],"Atlético Madrid":["Spain - La Liga","Atletico Madrid.png"],"Bayer Leverkusen":["Germany - Bundesliga","Bayer 04 Leverkusen.png"],"LOSC Lille":["France - Ligue 1","LOSC Lille.png"],"Aston Villa":["England - Premier League","Aston Villa.png"],"Atalanta":["Italy - Serie A","Atalanta BC.png"],"Borussia Dortmund":["Germany - Bundesliga","Borussia Dortmund.png"],"Real Madrid":["Spain - La Liga","Real Madrid.png"],"Bayern Mnichov":["Germany - Bundesliga","Bayern Munich.png"],"Juventus":["Italy - Serie A","Juventus FC.png"],"Celtic":["Scotland - Premiership","Celtic FC.png"],"Manchester City":["England - Premier League","Manchester City.png"],"Sporting CP":["Portugal - Liga Portugal","Sporting CP.png"],"Club Brugge":["Belgium - Jupiler Pro League","Club Brugge KV.png"],"Dinamo Záhřeb":["Croatia - SuperSport HNL","GNK Dinamo Zagreb.png"],"Stuttgart":["Germany - Bundesliga","VfB Stuttgart.png"],"Šachtar Doněck":["Ukraine - Premier League","Shakhtar Donetsk.png"],"Bologna":["Italy - Serie A","Bologna FC.png"],"Crvena zvezda":["Serbia - SuperLiga","Red Star Belgrade.png"],"Tottenham":["England - Premier League","Tottenham Hotspur.png"],"Barcelona":["Spain - La Liga","FC Barcelona.png"],"Chelsea":["England - Premier League","Chelsea FC.png"],"PSG":["France - Ligue 1","Paris Saint-Germain.png"],"Newcastle":["England - Premier League","Newcastle United.png"],"Galatasaray":["Turkey - Süper Lig","Galatasaray.png"],"AS Monaco":["France - Ligue 1","AS Monaco.png"],"Karabach":["Azerbaijan - Premier League","Qarabag FK.png"],"Bodø/Glimt":["Norway - Eliteserien","FK Bodo Glimt.png"],"Benfica":["Portugal - Liga Portugal","SL Benfica.png"],"Olympique Marseille":["France - Ligue 1","Olympique Marseille.png"],"Pafos":["Cyprus - First Division","Pafos FC.png"],"Union Saint-Gilloise":["Belgium - Jupiler Pro League","Union Saint-Gilloise.png"],"PSV Eindhoven":["Netherlands - Eredivisie","PSV Eindhoven.png"],"Athletic Bilbao":["Spain - La Liga","Athletic Bilbao.png"],"Liverpool":["England - Premier League","Liverpool FC.png"],"Neapol":["Italy - Serie A","SSC Napoli.png"]};const grid=document.getElementById('grid'),detail=document.getElementById('detail'),sort=document.getElementById('sort');let mode='2024/25';const fmt=x=>x.toLocaleString('cs-CZ',{maximumFractionDigits:2});function render(){grid.replaceChildren();for(const season of seasons){if(mode!==season.id)continue;const panel=document.createElement('section');panel.className='panel'+(season.id==='2025/26'?' compact-season':'');const h=document.createElement('h2');h.textContent='Sezóna '+season.id;panel.append(h);const scroll=document.createElement('div');scroll.className='scroll';const table=document.createElement('table');table.innerHTML='<thead><tr><th>Pořadí</th><th>Klub</th><th>Body</th><th><button type="button" class="ppbs-help" aria-expanded="false" aria-label="Co znamená PPBS?" title="Průměrný Počet Bodů Soupeřů">PPBS ⓘ</button></th></tr></thead>';const tbody=document.createElement('tbody');let rows=season.rows.slice();if(sort.checked){rows.sort((a,b)=>b[3]-a[3]||a[0]-b[0]);}rows.forEach((r,i)=>{if(!sort.checked&&((season.id==='2024/25'&&i===9)||(season.id==='2025/26'&&i===10))){const gap=document.createElement('tr');gap.className='gap';gap.innerHTML='<td colspan="4">...</td>';tbody.append(gap)}const tr=document.createElement('tr');tr.dataset.team=r[1];tr.tabIndex=0;const featured={'2024/25':['Atlético Madrid','Aston Villa','Real Madrid','Celtic','Manchester City','Sporting CP','Dinamo Záhřeb','Šachtar Doněck','Bologna'],'2025/26':['Tottenham','Manchester City','PSG','Galatasaray','Karabach','Union Saint-Gilloise','PSV Eindhoven','Athletic Bilbao']};if(featured[season.id].includes(r[1]))tr.classList.add('spotlight');if((season.id==='2024/25'&&['Inter Milán','Bayern Mnichov','Juventus','Crvena zvezda'].includes(r[1]))||(season.id==='2025/26'&&['Newcastle','Liverpool','Club Brugge','Neapol'].includes(r[1])))tr.classList.add('deemphasized');if(r[0]>=4&&r[0]<=8)tr.classList.add('zone-top');if(r[0]>=20&&r[0]<=24)tr.classList.add('zone-bottom');if(!sort.checked&&r[0]===8)tr.classList.add('cut-top');if(!sort.checked&&r[0]===24)tr.classList.add('cut-bottom');for(const [idx,v] of [r[0]+'.',r[1],r[2],fmt(r[3])].entries()){const td=document.createElement('td');if(idx===1){const wrap=document.createElement('span');wrap.className='club';const img=document.createElement('img');const loc=logos[r[1]];const remote=Array.isArray(loc)?'https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/'+loc.map(encodeURIComponent).join('/'):null;img.src='logos/'+localLogos[r[1]]+'.football-logos.cc.svg';img.alt='';img.loading='lazy';img.addEventListener('error',()=>{if(remote&&img.src!==remote)img.src=remote;else img.classList.add('bad')});const fb=document.createElement('span');fb.className='fallback';fb.textContent=r[1].slice(0,2).toUpperCase();const label=document.createElement('span');label.className='club-name';label.textContent=v;wrap.title=v;wrap.setAttribute('aria-label',v);img.alt=v;wrap.append(img,fb,label);td.append(wrap)}else if(idx===3){const badge=document.createElement('span');badge.className='ppbs-value';badge.textContent=v;td.append(badge)}else td.textContent=v;tr.append(td)}const show=()=>{const status=r[0]<=8?'přímý postup do osmifinále':r[0]<=24?'postup do play-off':'vyřazení';detail.textContent=season.id+' · '+r[1]+' · '+r[0]+'. místo · '+r[2]+' bodů · průměr soupeřů '+fmt(r[3])+' bodu · '+status+'.'};tr.addEventListener('click',show);tr.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show()}});tbody.append(tr)});table.append(tbody);scroll.append(table);panel.append(scroll);const expl=document.createElement('p');expl.hidden=true;expl.style.cssText="margin:0;padding:12px 16px;background:#0a2257;color:#e5f3ff;font-size:14px;line-height:1.5;font-family:Barlow,system-ui,sans-serif";expl.textContent='PPBS = Průměrný Počet Bodů Soupeřů. Aritmetický průměr konečných bodových zisků osmi soupeřů daného klubu v ligové fázi. Vyšší číslo naznačuje obtížnější los.';panel.append(expl);const help=table.querySelector('.ppbs-help');help.addEventListener('click',()=>{expl.hidden=!expl.hidden;help.setAttribute('aria-expanded',String(!expl.hidden))});grid.append(panel)}}document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mode;document.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render()}));sort.addEventListener('change',render);render()})();
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grafika 1 | Liga mistrů a síla soupeřů</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Barlow+Condensed:wght@600;700;800&display=swap"><style>
+:root{font-family:Barlow,system-ui,sans-serif;background:#071539;color:#f2f6ff}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:20px 18px 24px;max-width:1280px;background:radial-gradient(ellipse at 80% 0%,#173d93 0%,#0b215b 36%,#071539 78%);color:#f2f6ff}
+h1{font:800 clamp(24px,3vw,36px)/1.08 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:.02em;text-transform:uppercase;margin:0 0 6px}
+.intro{color:#c9d9ff;font-size:14.5px;line-height:1.45;max-width:960px;margin:0 0 14px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.toolbar button{border:1px solid #6389d4;background:#15367c;color:#fff;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;cursor:pointer;transition:background .15s,color .15s}
+.toolbar button:hover{background:#2553a8}
+.toolbar button[aria-pressed=true]{background:#eaf2ff;color:#082258;border-color:#eaf2ff}
+.toolbar label{margin-left:auto;font-size:14px;color:#e3ecff;display:inline-flex;align-items:center;gap:7px;cursor:pointer;white-space:nowrap}
+.toolbar input{width:16px;height:16px;accent-color:#73adff;margin:0;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 10px;font-size:13.5px;color:#e5eeff}
+.swatch{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(255,255,255,.35)}
+.detail{min-height:44px;border:1px solid rgba(134,184,255,.35);border-radius:10px;background:#0e2a66;padding:10px 14px;margin:0 0 12px;font-size:14.5px;line-height:1.4;color:#f3f7ff}
+.panel{border-radius:14px;background:rgba(10,27,72,.58);border:1px solid rgba(134,184,255,.22);padding:10px 12px 12px;box-shadow:0 12px 30px rgba(2,9,32,.38)}
+.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 8px;padding:0 4px}
+.panel h2{font:800 18px/1.1 'Barlow Condensed','Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:0;color:#eef4ff}
+.scroll{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0 3px;width:100%;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700}
+thead th{color:#b9d0ff;font-size:13px;text-transform:uppercase;letter-spacing:.04em;padding:4px 10px 6px;border-bottom:1px solid rgba(134,184,255,.28);text-align:left;vertical-align:middle}
+thead th:first-child{padding-left:12px;width:76px;text-align:center}
+thead th:nth-child(3),thead th:nth-child(4){text-align:center;width:104px}
+tbody tr.gap-row td{height:24px;padding:0 12px;text-align:center;color:#bfd5ff;font:600 12.5px/1 Barlow,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;border-radius:7px;border:1px dashed rgba(154,188,245,.36);background:repeating-linear-gradient(-45deg,rgba(19,46,104,.55),rgba(19,46,104,.55) 8px,rgba(11,29,72,.55) 8px,rgba(11,29,72,.55) 16px)}
+tbody tr.team-row{cursor:pointer;transition:transform .12s ease,filter .12s ease}
+tbody tr.team-row:hover{filter:brightness(1.12)}
+tbody tr.team-row:focus{outline:2px solid #a8d4ff;outline-offset:-2px}
+tbody tr.team-row td{height:32px;padding:0 10px;vertical-align:middle;font-size:18px;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)}
+tbody tr.team-row td:first-child{border-left:1px solid rgba(255,255,255,.1);border-right:1px solid rgba(255,255,255,.22);border-radius:8px 0 0 8px;padding-left:10px;text-align:center;font-family:Barlow,system-ui,sans-serif;font-variant-numeric:tabular-nums;font-size:15.5px;font-weight:800;color:#f5f9ff}
+tbody tr.team-row td:nth-child(2){font-size:18px;letter-spacing:.03em;text-transform:uppercase}
+tbody tr.team-row td:nth-child(3){border-left:1px solid rgba(255,255,255,.22);border-right:1px solid rgba(255,255,255,.22);text-align:center;font-family:Barlow,system-ui,sans-serif;font-variant-numeric:tabular-nums;font-size:16.5px;font-weight:800;color:#ffffff}
+tbody tr.team-row td:nth-child(4){text-align:center;border-right:1px solid rgba(255,255,255,.1);border-radius:0 8px 8px 0}
+tbody tr.zone-top td{background:linear-gradient(90deg,rgba(19,122,68,.8),rgba(23,138,78,.65))}
+tbody tr.zone-mid td{background:linear-gradient(90deg,rgba(22,58,132,.78),rgba(29,74,162,.64))}
+tbody tr.zone-out td{background:linear-gradient(90deg,rgba(156,34,48,.8),rgba(176,42,56,.65))}
+tbody tr.cut-top td{box-shadow:inset 0 -3px 0 #58e39a}
+tbody tr.cut-out td{box-shadow:inset 0 -3px 0 #ff7b89}
+.club{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.club-name{text-transform:uppercase}
+.club img{width:20px;height:20px;object-fit:contain;flex:none}
+.club .fallback{width:20px;height:20px;display:none;align-items:center;justify-content:center;border-radius:50%;background:#4e78c0;color:#fff;font:700 9px Barlow,sans-serif;flex:none}
+.club img.bad{display:none}.club img.bad+.fallback{display:flex}
+.ppbs-value{display:inline-flex;align-items:center;justify-content:center;min-width:58px;height:24px;padding:0 9px;border-radius:999px;background:#fff;color:#071b4a;font:800 14.5px/1 Barlow,system-ui,sans-serif;font-variant-numeric:tabular-nums;box-shadow:0 2px 6px rgba(2,11,43,.45)}
+.ppbs-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center}
+.ppbs-help{border:1px solid #8ac9ff;border-radius:999px;background:#174b91;color:#effaff;padding:3px 10px;font:800 13px/1.2 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:.03em;cursor:pointer}
+.ppbs-help:hover,.ppbs-help:focus-visible{background:#2877bc;outline:2px solid #b9e7ff;outline-offset:2px}
+.ppbs-popover{position:fixed;z-index:50;width:min(320px,calc(100vw - 24px));padding:11px 13px;border-radius:10px;background:#0b235a;border:1px solid #8ac9ff;color:#eef6ff;font:400 13px/1.45 Barlow,system-ui,sans-serif;text-transform:none;letter-spacing:0;box-shadow:0 14px 32px rgba(0,0,0,.55)}
+.ppbs-popover strong{color:#fff;display:block;margin-bottom:3px;font-size:13.5px}
+@media(max-width:600px){body{padding:12px 10px}.toolbar label{margin-left:0;width:100%}tbody tr.team-row td{height:30px;font-size:16px}tbody tr.team-row td:first-child{font-size:14.5px}tbody tr.team-row td:nth-child(3){font-size:15.5px}.ppbs-value{font-size:13.5px;height:22px;min-width:52px}}
+</style></head><body>
+<h1>Rozhoduje výkon, nebo síla losu?</h1>
+<p class="intro">Vybrané části konečných tabulek ligové fáze Ligy mistrů. Porovnejte body klubů a průměrný bodový zisk jejich osmi soupeřů. Vyšší průměr naznačuje náročnější los.</p>
+<div class="toolbar">
+  <button type="button" data-mode="2024/25" aria-pressed="true">2024/25</button>
+  <button type="button" data-mode="2025/26" aria-pressed="false">2025/26</button>
+  <label><input type="checkbox" id="sort"> Seřadit podle síly soupeřů</label>
+</div>
+<div class="legend">
+  <span><i class="swatch" style="background:rgba(23,138,78,.85)"></i>Přímý postup (1.–8. místo)</span>
+  <span><i class="swatch" style="background:rgba(29,74,162,.85)"></i>Postup do play-off (9.–24. místo)</span>
+  <span><i class="swatch" style="background:rgba(176,42,56,.85)"></i>Vyřazení (25.–36. místo)</span>
+</div>
+<div class="detail" id="detail" aria-live="polite">Vyberte klub v tabulce pro zobrazení detailu.</div>
+<div class="grid" id="grid"></div>
+<div class="ppbs-popover" id="ppbsPopover" role="dialog" aria-label="Vysvětlení PPBS" hidden>
+  <strong>PPBS = Průměrný Počet Bodů Soupeřů</strong>
+  Aritmetický průměr konečných bodových zisků osmi soupeřů daného klubu v ligové fázi. Vyšší číslo naznačuje obtížnější los.
+</div>
+<script>
+(()=>{'use strict';
+const seasons=[
+  {id:'2024/25',rows:[
+    [4,'Atlético Madrid',18,8.5],
+    [6,'Bayer Leverkusen',16,13.25],
+    [7,'LOSC Lille',16,12.75],
+    [8,'Aston Villa',16,9],
+    [9,'Atalanta',15,11],
+    [10,'Borussia Dortmund',15,10.88],
+    [11,'Real Madrid',15,13.5],
+    [21,'Celtic Glasgow',12,8.88],
+    [22,'Manchester City',11,10.38],
+    [23,'Sporting CP',11,10.75],
+    [25,'Dinamo Záhřeb',11,11.5],
+    [26,'Stuttgart',10,8.12],
+    [27,'Šachtar Doněck',7,12.12],
+    [28,'Bologna',6,14]
+  ]},
+  {id:'2025/26',rows:[
+    [4,'Tottenham',17,7.5],
+    [5,'Barcelona',16,10],
+    [6,'Chelsea',16,11.5],
+    [7,'Sporting CP',16,10.5],
+    [8,'Manchester City',16,9.5],
+    [9,'Real Madrid',15,10.88],
+    [10,'Inter Milán',15,10.62],
+    [11,'PSG',14,14.62],
+    [20,'Galatasaray',10,10.62],
+    [21,'AS Monaco',10,12.38],
+    [22,'Karabach',10,9.62],
+    [23,'Bodø/Glimt',9,11.62],
+    [24,'Benfica',9,11.75],
+    [25,'Olympique Marseille',9,12.62],
+    [26,'Pafos',9,9.5],
+    [27,'Union Saint-Gilloise',9,12.88],
+    [28,'PSV Eindhoven',8,13.25],
+    [29,'Athletic Bilbao',8,13.12]
+  ]}
+];
+const localLogos={
+  "Atlético Madrid":"spain_atletico-madrid","Bayer Leverkusen":"germany_bayer-leverkusen",
+  "LOSC Lille":"france_lille","Aston Villa":"england_aston-villa","Atalanta":"italy_atalanta",
+  "Borussia Dortmund":"germany_borussia-dortmund","Real Madrid":"spain_real-madrid",
+  "Celtic Glasgow":"scotland_celtic","Manchester City":"england_manchester-city",
+  "Sporting CP":"portugal_sporting-cp","Dinamo Záhřeb":"croatia_dinamo-zagreb",
+  "Stuttgart":"germany_vfb-stuttgart","Šachtar Doněck":"ukraine_shakhtar",
+  "Bologna":"italy_bologna","Tottenham":"england_tottenham","Barcelona":"spain_barcelona",
+  "Chelsea":"england_chelsea","Inter Milán":"italy_inter","PSG":"france_paris-saint-germain",
+  "Galatasaray":"turkey_galatasaray","AS Monaco":"france_as-monaco",
+  "Karabach":"azerbaijan_qarabag","Bodø/Glimt":"norway_bodo-glimt",
+  "Benfica":"portugal_benfica","Olympique Marseille":"france_marseille",
+  "Pafos":"cyprus_pafos","Union Saint-Gilloise":"belgium_union-saint-Gilloise",
+  "PSV Eindhoven":"netherlands_psv","Athletic Bilbao":"spain_athletic-club"
+};
+const logos={
+  "Atlético Madrid":["Spain - La Liga","Atletico Madrid.png"],"Bayer Leverkusen":["Germany - Bundesliga","Bayer 04 Leverkusen.png"],
+  "LOSC Lille":["France - Ligue 1","LOSC Lille.png"],"Aston Villa":["England - Premier League","Aston Villa.png"],
+  "Atalanta":["Italy - Serie A","Atalanta BC.png"],"Borussia Dortmund":["Germany - Bundesliga","Borussia Dortmund.png"],
+  "Real Madrid":["Spain - La Liga","Real Madrid.png"],"Celtic Glasgow":["Scotland - Premiership","Celtic FC.png"],
+  "Manchester City":["England - Premier League","Manchester City.png"],"Sporting CP":["Portugal - Liga Portugal","Sporting CP.png"],
+  "Dinamo Záhřeb":["Croatia - SuperSport HNL","GNK Dinamo Zagreb.png"],"Stuttgart":["Germany - Bundesliga","VfB Stuttgart.png"],
+  "Šachtar Doněck":["Ukraine - Premier League","Shakhtar Donetsk.png"],"Bologna":["Italy - Serie A","Bologna FC.png"],
+  "Tottenham":["England - Premier League","Tottenham Hotspur.png"],"Barcelona":["Spain - La Liga","FC Barcelona.png"],
+  "Chelsea":["England - Premier League","Chelsea FC.png"],"Inter Milán":["Italy - Serie A","Inter Milan.png"],
+  "PSG":["France - Ligue 1","Paris Saint-Germain.png"],"Galatasaray":["Turkey - Süper Lig","Galatasaray.png"],
+  "AS Monaco":["France - Ligue 1","AS Monaco.png"],"Karabach":["Azerbaijan - Premier League","Qarabag FK.png"],
+  "Bodø/Glimt":["Norway - Eliteserien","FK Bodo Glimt.png"],"Benfica":["Portugal - Liga Portugal","SL Benfica.png"],
+  "Olympique Marseille":["France - Ligue 1","Olympique Marseille.png"],"Pafos":["Cyprus - First Division","Pafos FC.png"],
+  "Union Saint-Gilloise":["Belgium - Jupiler Pro League","Union Saint-Gilloise.png"],"PSV Eindhoven":["Netherlands - Eredivisie","PSV Eindhoven.png"],
+  "Athletic Bilbao":["Spain - La Liga","Athletic Bilbao.png"]
+};
+
+const grid=document.getElementById('grid');
+const detail=document.getElementById('detail');
+const sort=document.getElementById('sort');
+const popover=document.getElementById('ppbsPopover');
+let mode='2024/25';
+let pinnedHelpBtn=null;
+let hoverTimer=null;
+
+const fmt=x=>x.toLocaleString('cs-CZ',{maximumFractionDigits:2});
+
+function positionPopover(btn){
+  const rect=btn.getBoundingClientRect();
+  const popRect=popover.getBoundingClientRect();
+  const w=popRect.width||320;
+  const h=popRect.height||90;
+  let left=rect.left+rect.width/2-w/2;
+  left=Math.max(12,Math.min(left,window.innerWidth-w-12));
+  let top=rect.bottom+8;
+  if(top+h>window.innerHeight-12){top=Math.max(12,rect.top-h-8);}
+  popover.style.left=left+'px';
+  popover.style.top=top+'px';
+}
+
+function openPopover(btn,pin=false){
+  clearTimeout(hoverTimer);
+  if(pin)pinnedHelpBtn=btn;
+  popover.hidden=false;
+  positionPopover(btn);
+  btn.setAttribute('aria-expanded','true');
+}
+
+function closePopover(force=false){
+  if(pinnedHelpBtn&&!force)return;
+  popover.hidden=true;
+  document.querySelectorAll('.ppbs-help').forEach(b=>b.setAttribute('aria-expanded','false'));
+  if(force)pinnedHelpBtn=null;
+}
+
+document.addEventListener('click',e=>{
+  const btn=e.target.closest('.ppbs-help');
+  if(btn){
+    e.stopPropagation();
+    if(pinnedHelpBtn===btn&&!popover.hidden){
+      closePopover(true);
+    }else{
+      document.querySelectorAll('.ppbs-help').forEach(b=>b.setAttribute('aria-expanded','false'));
+      openPopover(btn,true);
+    }
+    return;
+  }
+  if(!e.target.closest('#ppbsPopover')){
+    closePopover(true);
+  }
+});
+
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape')closePopover(true);
+});
+
+window.addEventListener('scroll',()=>{if(!popover.hidden&&pinnedHelpBtn)positionPopover(pinnedHelpBtn);},{passive:true});
+window.addEventListener('resize',()=>{if(!popover.hidden&&pinnedHelpBtn)positionPopover(pinnedHelpBtn);});
+
+function makeGapRow(fromPos,toPos){
+  const tr=document.createElement('tr');
+  tr.className='gap-row';
+  const label=fromPos===toPos?`${fromPos}. místo vynecháno`:`${fromPos}.–${toPos}. místo vynecháno`;
+  tr.innerHTML=`<td colspan="4">${label}</td>`;
+  return tr;
+}
+
+function render(){
+  closePopover(true);
+  grid.replaceChildren();
+  for(const season of seasons){
+    if(mode!==season.id)continue;
+    const panel=document.createElement('section');
+    panel.className='panel';
+    const head=document.createElement('div');
+    head.className='panel-head';
+    const h=document.createElement('h2');
+    h.textContent='Sezóna '+season.id;
+    head.append(h);
+    panel.append(head);
+
+    const scroll=document.createElement('div');
+    scroll.className='scroll';
+    const table=document.createElement('table');
+    table.innerHTML='<thead><tr><th>Pořadí</th><th>Klub</th><th>Body</th><th><span class="ppbs-wrap"><button type="button" class="ppbs-help" aria-expanded="false" aria-controls="ppbsPopover" aria-label="Co znamená PPBS?">PPBS ⓘ</button></span></th></tr></thead>';
+    const tbody=document.createElement('tbody');
+
+    const rows=season.rows.slice();
+    if(sort.checked)rows.sort((a,b)=>b[3]-a[3]||a[0]-b[0]);
+
+    if(!sort.checked&&rows.length&&rows[0][0]>1){
+      tbody.append(makeGapRow(1,rows[0][0]-1));
+    }
+
+    rows.forEach((r,i)=>{
+      if(!sort.checked&&i>0&&rows[i-1][0]<=8&&r[0]>8){
+        const cut=tbody.lastElementChild;
+        if(cut&&cut.classList.contains('team-row'))cut.classList.add('cut-top');
+      }
+      if(!sort.checked&&i>0&&rows[i-1][0]<=24&&r[0]>24){
+        const cut=tbody.lastElementChild;
+        if(cut&&cut.classList.contains('team-row'))cut.classList.add('cut-out');
+      }
+      if(!sort.checked&&i>0&&(r[0]-rows[i-1][0])>=4){
+        tbody.append(makeGapRow(rows[i-1][0]+1,r[0]-1));
+      }
+
+      const tr=document.createElement('tr');
+      tr.className='team-row '+(r[0]<=8?'zone-top':r[0]<=24?'zone-mid':'zone-out');
+      tr.dataset.team=r[1];
+      tr.tabIndex=0;
+
+      const vals=[r[0]+'.',r[1],r[2],fmt(r[3])];
+      vals.forEach((v,idx)=>{
+        const td=document.createElement('td');
+        if(idx===1){
+          const wrap=document.createElement('span');
+          wrap.className='club';
+          const img=document.createElement('img');
+          const loc=logos[r[1]];
+          const remote=Array.isArray(loc)?'https://raw.githubusercontent.com/luukhopman/football-logos/master/logos/'+loc.map(encodeURIComponent).join('/'):null;
+          img.src='logos/'+localLogos[r[1]]+'.football-logos.cc.svg';
+          img.alt=r[1];
+          img.loading='lazy';
+          img.addEventListener('error',()=>{if(remote&&img.src!==remote)img.src=remote;else img.classList.add('bad');});
+          const fb=document.createElement('span');
+          fb.className='fallback';
+          fb.textContent=r[1].slice(0,2).toUpperCase();
+          const label=document.createElement('span');
+          label.className='club-name';
+          label.textContent=v;
+          wrap.append(img,fb,label);
+          td.append(wrap);
+        }else if(idx===3){
+          const badge=document.createElement('span');
+          badge.className='ppbs-value';
+          badge.textContent=v;
+          td.append(badge);
+        }else{
+          td.textContent=v;
+        }
+        tr.append(td);
+      });
+
+      const show=()=>{
+        const status=r[0]<=8?'přímý postup do osmifinále':r[0]<=24?'postup do play-off':'vyřazení';
+        detail.textContent=season.id+' · '+r[1]+' · '+r[0]+'. místo · '+r[2]+' bodů · průměr soupeřů '+fmt(r[3])+' bodu · '+status+'.';
+      };
+      tr.addEventListener('click',show);
+      tr.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show();}});
+      tbody.append(tr);
+    });
+
+    if(!sort.checked&&rows.length&&rows[rows.length-1][0]<36){
+      tbody.append(makeGapRow(rows[rows.length-1][0]+1,36));
+    }
+
+    table.append(tbody);
+    scroll.append(table);
+    panel.append(scroll);
+
+    const help=table.querySelector('.ppbs-help');
+    help.addEventListener('pointerenter',e=>{
+      if(e.pointerType==='mouse')openPopover(help,false);
+    });
+    help.addEventListener('pointerleave',()=>{
+      hoverTimer=setTimeout(()=>closePopover(false),140);
+    });
+    popover.addEventListener('pointerenter',()=>clearTimeout(hoverTimer));
+    popover.addEventListener('pointerleave',()=>{
+      hoverTimer=setTimeout(()=>closePopover(false),140);
+    });
+
+    grid.append(panel);
+  }
+}
+
+document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{
+  mode=b.dataset.mode;
+  document.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  render();
+}));
+sort.addEventListener('change',render);
+render();
+})();
 </script></body></html>
