@@ -13,13 +13,13 @@ button:hover .zoom,button:focus .zoom{transform:scale(1.4)}
 button:first-child .zoom{transform-origin:left center}button:last-child .zoom{transform-origin:right center}
 .in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s}
 .face{position:absolute;inset:0;border-radius:50%;display:flex;align-items:center;justify-content:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 0 0 2px #071539}
-.front{background:radial-gradient(circle at 35% 30%,#3f7ff0,#123a94);font:800 24cqw 'Barlow Condensed',sans-serif}
+.front{background:radial-gradient(circle at 35% 30%,#3f7ff0,#123a94);font:800 17.5cqw 'Barlow Condensed',sans-serif;letter-spacing:.02em;text-transform:uppercase;padding:0 8cqw;text-align:center;line-height:1.05}
 .back{flex-direction:column;gap:3.5cqw;background:radial-gradient(circle,#dbe7ff,#a9c2f5);color:#0b2a75;transform:rotateY(180deg);font:700 10cqw 'Barlow Condensed',sans-serif}
 .back img{width:38cqw;height:38cqw;object-fit:contain}
 .dots{display:flex;gap:.9cqw;flex-wrap:nowrap;justify-content:center}
-.dot{width:18.5cqw;height:18.5cqw;border-radius:50%;background:#fff;color:#0b2a75;display:flex;align-items:center;justify-content:center;font:800 9.2cqw 'Barlow Condensed','Arial Narrow',sans-serif;line-height:1}
+.dot{width:18.5cqw;height:18.5cqw;border-radius:50%;background:#fff;color:#0b2a75;display:flex;align-items:center;justify-content:center;font:800 8.6cqw 'Barlow Condensed','Arial Narrow',sans-serif;line-height:1}
 .dot svg{width:62%;height:62%;fill:#0b2a75}
-.pot{background:#173d91;color:#fff}
+.pot{background:#173d91;color:#fff;font-size:6.3cqw;letter-spacing:-.01em}
 .w,.l,.d{color:#fff}.w{background:#137a3d}.l{background:#c22525}.d{background:#5b6577}
 button.on .in{transform:rotateY(180deg)}button:focus-visible{outline:3px solid #9cc2ff;border-radius:50%}
 @media(max-width:600px){body{padding:18px 8px}button:hover .zoom,button:focus .zoom{transform:scale(2.3)}}
@@ -28,10 +28,10 @@ button.on .in{transform:rotateY(180deg)}button:focus-visible{outline:3px solid #
 const pts={"spain_villarreal": 1, "norway_bodo-glimt": 9, "france_as-monaco": 10, "denmark_copenhagen": 8, "france_paris-saint-germain": 14, "czech-republic_slavia-praha": 3, "germany_borussia-dortmund": 11, "germany_eintracht-frankfurt": 4, "italy_atalanta": 13, "spain_barcelona": 16, "germany_bayer-leverkusen": 12, "germany_bayern-munchen": 21, "england_tottenham": 17, "spain_athletic-club": 8, "portugal_sporting-cp": 16, "england_newcastle": 14};
 const plane='<svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.5-1 3.500 1v-1.500L13 19v-5.500z"/></svg>',house='<svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3z"/></svg>';
 const data=[
-  ["Tottenham", [
+  ["Tottenham Hotspur", [
     {"n": "Villarreal", "f": "spain_villarreal", "h": "doma", "r": "1:0", "p": 2},
     {"n": "Bodø/Glimt", "f": "norway_bodo-glimt", "h": "venku", "r": "2:2", "p": 3},
-    {"n": "AS Monaco", "f": "france_as-monaco", "h": "venku", "r": "0:0", "p": 4},
+    {"n": "Monaco", "f": "france_as-monaco", "h": "venku", "r": "0:0", "p": 4},
     {"n": "FC Kodaň", "f": "denmark_copenhagen", "h": "doma", "r": "4:0", "p": 4},
     {"n": "PSG", "f": "france_paris-saint-germain", "h": "venku", "r": "3:5", "p": 1},
     {"n": "Slavia Praha", "f": "czech-republic_slavia-praha", "h": "doma", "r": "3:0", "p": 3},
@@ -60,7 +60,7 @@ for(const [club,games] of data){
   const [us,them]=g.r.split(':').map(Number),res=us>them?'w':us<them?'l':'d',total=pts[g.f];
   const b=document.createElement('button'),text=(i+1)+'.: '+g.n+' ('+g.h+', '+g.p+'. koš), '+g.r+', soupeř získal v ligové fázi celkem bodů: '+total;
   b.type='button';b.setAttribute('aria-label',text);
-  b.innerHTML='<span class="zoom"><span class="in"><span class="face front">K'+g.p+'</span><span class="face back"><img alt="" src="logos/'+g.f+'.football-logos.cc.svg"><span class="dots"><span class="dot">'+(g.h==='doma'?house:plane)+'</span><span class="dot '+res+'">'+g.r+'</span><span class="dot">'+total+'</span><span class="dot pot">K'+g.p+'</span></span></span></span></span>';
+  b.innerHTML='<span class="zoom"><span class="in"><span class="face front">Koš '+g.p+'</span><span class="face back"><img alt="" src="logos/'+g.f+'.football-logos.cc.svg"><span class="dots"><span class="dot">'+(g.h==='doma'?house:plane)+'</span><span class="dot '+res+'">'+g.r+'</span><span class="dot">'+total+'</span><span class="dot pot">Koš '+g.p+'</span></span></span></span></span>';
   b.querySelector('img').onerror=e=>e.target.replaceWith(g.n);
   b.onpointerenter=e=>{if(e.pointerType==='mouse')b.classList.add('on')};
   b.onclick=()=>{b.classList.toggle('on')};
