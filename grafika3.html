@@ -49,6 +49,7 @@ const data=[
     {"n": "Newcastle", "f": "england_newcastle", "h": "doma", "r": "1:1", "p": 4}
   ]]
 ];
+const pots=["Koš 1","Koš 1","Koš 2","Koš 2","Koš 3","Koš 3","Koš 4","Koš 4"];
 const main=document.querySelector('main');
 for(const [club,games] of data){
  const sorted=[...games].sort((a,b)=>a.p-b.p);
@@ -60,7 +61,7 @@ for(const [club,games] of data){
   const [us,them]=g.r.split(':').map(Number),res=us>them?'w':us<them?'l':'d',total=pts[g.f];
   const b=document.createElement('button'),text=(i+1)+'.: '+g.n+' ('+g.h+', '+g.p+'. koš), '+g.r+', soupeř získal v ligové fázi celkem bodů: '+total;
   b.type='button';b.setAttribute('aria-label',text);
-  b.innerHTML='<span class="zoom"><span class="in"><span class="face front">Koš \'+g.p+\'</span><span class="face back"><img alt="" src="logos/'+g.f+'.football-logos.cc.svg"><span class="dots"><span class="dot">'+(g.h==='doma'?house:plane)+'</span><span class="dot '+res+'">'+g.r+'</span><span class="dot">'+total+'</span></span></span></span></span>';
+  b.innerHTML='<span class="zoom"><span class="in"><span class=\"face front\">'+pots[i]+'</span><span class="face back"><img alt="" src="logos/'+g.f+'.football-logos.cc.svg"><span class="dots"><span class="dot">'+(g.h==='doma'?house:plane)+'</span><span class="dot '+res+'">'+g.r+'</span><span class="dot">'+total+'</span></span></span></span></span>';
   b.querySelector('img').onerror=e=>e.target.replaceWith(g.n);
   b.onpointerenter=e=>{if(e.pointerType==='mouse')b.classList.add('on')};
   b.onclick=()=>{b.classList.toggle('on')};
