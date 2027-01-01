@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Soupeři Tottenhamu a PSG 2025/26</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Barlow+Condensed:wght@700;800&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;padding:18px;background:#071539;color:#fff;font-family:Barlow,system-ui,sans-serif;text-align:center}
+h2{font:800 26px 'Barlow Condensed','Arial Narrow',sans-serif;text-transform:uppercase;margin:12px 0}
+.row{display:flex;justify-content:center;max-width:900px;margin:0 auto;padding:18px 0 30px}
+button{all:unset;cursor:pointer;position:relative;display:block;width:15%;aspect-ratio:1;perspective:900px;container-type:inline-size;flex:none}
+button+button{margin-left:-2.85%}
+button:hover,button:focus{z-index:5}
+.zoom{position:absolute;inset:0;transition:transform .3s;pointer-events:none}
+button:hover .zoom,button:focus .zoom{transform:scale(1.4)}
+button:first-child .zoom{transform-origin:left center}button:last-child .zoom{transform-origin:right center}
+.in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s}
+.face{position:absolute;inset:0;border-radius:50%;display:flex;align-items:center;justify-content:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 0 0 2px #071539}
+.front{background:radial-gradient(circle at 35% 30%,#3f7ff0,#123a94);font:800 24cqw 'Barlow Condensed',sans-serif}
+.back{flex-direction:column;gap:4cqw;background:radial-gradient(circle,#dbe7ff,#a9c2f5);color:#0b2a75;transform:rotateY(180deg);font:700 10cqw 'Barlow Condensed',sans-serif}
+.back img{width:42cqw;height:42cqw;object-fit:contain}
+.dots{display:flex;gap:1cqw}
+.dot{width:22cqw;height:22cqw;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font:800 11cqw 'Barlow Condensed','Arial Narrow',sans-serif}
+.dot svg{width:62%;height:62%;fill:#0b2a75}
+.w,.l,.d{color:#fff}.w{background:#137a3d}.l{background:#c22525}.d{background:#5b6577}
+button.on .in{transform:rotateY(180deg)}button:focus-visible{outline:3px solid #9cc2ff;border-radius:50%}
+#info{min-height:1.5em;margin:0}
+@media(max-width:600px){body{padding:18px 8px}button:hover .zoom,button:focus .zoom{transform:scale(2.3)}}
+</style></head><body><main></main>
+<script>
+const pts={"spain_villarreal": 1, "norway_bodo-glimt": 9, "france_as-monaco": 10, "denmark_copenhagen": 8, "france_paris-saint-germain": 14, "czech-republic_slavia-praha": 3, "germany_borussia-dortmund": 11, "germany_eintracht-frankfurt": 4, "italy_atalanta": 13, "spain_barcelona": 16, "germany_bayer-leverkusen": 12, "germany_bayern-munchen": 21, "england_tottenham": 17, "spain_athletic-club": 8, "portugal_sporting-cp": 16, "england_newcastle": 14};
+const plane='<svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.5-1 3.500 1v-1.500L13 19v-5.500z"/></svg>',house='<svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3z"/></svg>';
+const data=[["Tottenham Hotspur", [{"n": "Villarreal", "f": "spain_villarreal", "h": "doma", "r": "1:0"}, {"n": "Bodø/Glimt", "f": "norway_bodo-glimt", "h": "venku", "r": "2:2"}, {"n": "Monaco", "f": "france_as-monaco", "h": "venku", "r": "0:0"}, {"n": "FC Kodaň", "f": "denmark_copenhagen", "h": "doma", "r": "4:0"}, {"n": "PSG", "f": "france_paris-saint-germain", "h": "venku", "r": "3:5"}, {"n": "Slavia Praha", "f": "czech-republic_slavia-praha", "h": "doma", "r": "3:0"}, {"n": "Borussia Dortmund", "f": "germany_borussia-dortmund", "h": "doma", "r": "2:0"}, {"n": "Eintracht Frankfurt", "f": "germany_eintracht-frankfurt", "h": "venku", "r": "2:0"}]], ["PSG", [{"n": "Atalanta", "f": "italy_atalanta", "h": "doma", "r": "4:0"}, {"n": "Barcelona", "f": "spain_barcelona", "h": "venku", "r": "2:1"}, {"n": "Bayer Leverkusen", "f": "germany_bayer-leverkusen", "h": "venku", "r": "7:2"}, {"n": "Bayern Mnichov", "f": "germany_bayern-munchen", "h": "doma", "r": "1:2"}, {"n": "Tottenham", "f": "england_tottenham", "h": "doma", "r": "5:3"}, {"n": "Athletic Bilbao", "f": "spain_athletic-club", "h": "venku", "r": "0:0"}, {"n": "Sporting CP", "f": "portugal_sporting-cp", "h": "venku", "r": "1:2"}, {"n": "Newcastle", "f": "england_newcastle", "h": "doma", "r": "1:1"}]]],main=document.querySelector('main');
+for(const [club,games] of data){
+ const title='<h2>'+club+' 2025/2026</h2>',below=club==='PSG';
+ if(!below)main.insertAdjacentHTML('beforeend',title);
+ const row=document.createElement('div');row.className='row';main.append(row);
+ if(below)main.insertAdjacentHTML('beforeend',title);
+ games.forEach((g,i)=>{
+  const [us,them]=g.r.split(':').map(Number),res=us>them?'w':us<them?'l':'d',total=pts[g.f];
+  const b=document.createElement('button'),text=(i+1)+'. kolo: '+g.n+' ('+g.h+'), '+g.r+', soupeř získal v ligové fázi celkem bodů: '+total;
+  b.type='button';b.setAttribute('aria-label',text);
+  b.innerHTML='<span class="zoom"><span class="in"><span class="face front">'+(i+1)+'.</span><span class="face back"><img alt="" src="logos/'+g.f+'.football-logos.cc.svg"><span class="dots"><span class="dot">'+(g.h==='doma'?house:plane)+'</span><span class="dot '+res+'">'+g.r+'</span><span class="dot">'+total+'</span></span></span></span></span>';
+  b.querySelector('img').onerror=e=>e.target.replaceWith(g.n);
+  b.onpointerenter=e=>{if(e.pointerType==='mouse')b.classList.add('on')};
+  b.onclick=()=>{b.classList.toggle('on')};
+  b.onpointerleave=()=>b.blur();
+  row.append(b);
+ });
+}
+</script></body></html>
