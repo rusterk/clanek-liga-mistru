@@ -19,7 +19,6 @@ button:first-child .zoom{transform-origin:left center}button:last-child .zoom{tr
 .dots{display:flex;gap:.9cqw;flex-wrap:nowrap;justify-content:center}
 .dot{width:18.5cqw;height:18.5cqw;border-radius:50%;background:#fff;color:#0b2a75;display:flex;align-items:center;justify-content:center;font:800 8.6cqw 'Barlow Condensed','Arial Narrow',sans-serif;line-height:1}
 .dot svg{width:62%;height:62%;fill:#0b2a75}
-.pot{background:#173d91;color:#fff;font-size:6.3cqw;letter-spacing:-.01em}
 .w,.l,.d{color:#fff}.w{background:#137a3d}.l{background:#c22525}.d{background:#5b6577}
 button.on .in{transform:rotateY(180deg)}button:focus-visible{outline:3px solid #9cc2ff;border-radius:50%}
 @media(max-width:600px){body{padding:18px 8px}button:hover .zoom,button:focus .zoom{transform:scale(2.3)}}
@@ -60,7 +59,7 @@ for(const [club,games] of data){
   const [us,them]=g.r.split(':').map(Number),res=us>them?'w':us<them?'l':'d',total=pts[g.f];
   const b=document.createElement('button'),text=(i+1)+'.: '+g.n+' ('+g.h+', '+g.p+'. koš), '+g.r+', soupeř získal v ligové fázi celkem bodů: '+total;
   b.type='button';b.setAttribute('aria-label',text);
-  b.innerHTML='<span class="zoom"><span class="in"><span class="face front">Koš '+g.p+'</span><span class="face back"><img alt="" src="logos/'+g.f+'.football-logos.cc.svg"><span class="dots"><span class="dot">'+(g.h==='doma'?house:plane)+'</span><span class="dot '+res+'">'+g.r+'</span><span class="dot">'+total+'</span><span class="dot pot">Koš '+g.p+'</span></span></span></span></span>';
+  b.innerHTML='<span class="zoom"><span class="in"><span class="face front"></span><span class="face back"><img alt="" src="logos/'+g.f+'.football-logos.cc.svg"><span class="dots"><span class="dot">'+(g.h==='doma'?house:plane)+'</span><span class="dot '+res+'">'+g.r+'</span><span class="dot">'+total+'</span></span></span></span></span>';
   b.querySelector('img').onerror=e=>e.target.replaceWith(g.n);
   b.onpointerenter=e=>{if(e.pointerType==='mouse')b.classList.add('on')};
   b.onclick=()=>{b.classList.toggle('on')};
